@@ -493,62 +493,7 @@
 							(sections[name].events[type][i])();
 	
 				},
-				sections = {
-					'about': {
-						events: {
-							onopen: [
-								function() { 
-									gtag('config', 'G-52BB3MTCZ4', { 'page_path': '/#about' });
-								},
-							],
-						},
-					},
-					'projects': {
-						events: {
-							onopen: [
-								function() { 
-									gtag('config', 'G-52BB3MTCZ4', { 'page_path': '/#projects' });
-								},
-							],
-						},
-					},
-					'resume': {
-						events: {
-							onopen: [
-								function() { 
-									gtag('config', 'G-52BB3MTCZ4', { 'page_path': '/#resume' });
-								},
-							],
-						},
-					},
-					'contact': {
-						events: {
-							onopen: [
-								function() { 
-									gtag('config', 'G-52BB3MTCZ4', { 'page_path': '/#contact' });
-								},
-							],
-						},
-					},
-					'contact-done': {
-						events: {
-							onopen: [
-								function() { 
-									gtag('config', 'G-52BB3MTCZ4', { 'page_path': '/#contact-done' });
-								},
-							],
-						},
-					},
-					'home': {
-						events: {
-							onopen: [
-								function() { 
-									gtag('config', 'G-52BB3MTCZ4', { 'page_path': '/' });
-								},
-							],
-						},
-					},
-				};
+				sections = {};
 	
 			// Expose doNextSection, doPreviousSection, doFirstSection, doLastSection.
 				window._next = doNextSection;
